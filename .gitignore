@@ -25,7 +25,6 @@ wheels/
 venv/
 ENV/
 env/
-socrates_env/
 
 # IDE
 .vscode/
